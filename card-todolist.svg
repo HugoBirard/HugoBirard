@@ -1,0 +1,33 @@
+<svg width="418" height="174" viewBox="0 0 418 174" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="418" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#00FFCC" stop-opacity="0.2"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="416" height="172" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+  <rect x="20" y="1" width="160" height="2.5" rx="1.25" fill="url(#accent)"/>
+  <rect x="20" y="20" width="38" height="38" rx="10" fill="#58A6FF" fill-opacity="0.12" stroke="#58A6FF" stroke-opacity="0.38"/>
+  <path d="M31 39.5L36.5 45L47.5 33.5" stroke="#58A6FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="37" class="sans" font-size="16" font-weight="700" fill="#F0F6FC">App-ToDoList</text>
+  <text x="70" y="53" class="mono" font-size="10.5" font-weight="600" fill="#58A6FF" letter-spacing="0.5">DESKTOP APP · COLLABORATIF</text>
+  <text x="394" y="38" text-anchor="end" class="sans" font-size="16" fill="#6E7681">↗</text>
+  <text x="20" y="84" class="sans" font-size="12.5" fill="#9BA3AE">Gestionnaire de tâches local &amp; réseau avec</text>
+  <text x="20" y="102" class="sans" font-size="12.5" fill="#9BA3AE">fenêtrage natif GTK4 / WebKit6, sync multi-PC,</text>
+  <text x="20" y="120" class="sans" font-size="12.5" fill="#9BA3AE">thèmes SVG artistiques et bot Discord intégré.</text>
+  <g transform="translate(20, 136)">
+    <rect x="0" y="0" width="72" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+    <circle cx="12" cy="11" r="3.5" fill="#3776AB"/>
+    <text x="22" y="14.5" class="mono" font-size="10.5" fill="#E6EDF3">Python</text>
+    <rect x="80" y="0" width="72" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+    <circle cx="92" cy="11" r="3.5" fill="#58A6FF"/>
+    <text x="102" y="14.5" class="mono" font-size="10.5" fill="#E6EDF3">SQLite</text>
+    <rect x="160" y="0" width="60" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+    <circle cx="172" cy="11" r="3.5" fill="#4A86CF"/>
+    <text x="182" y="14.5" class="mono" font-size="10.5" fill="#E6EDF3">GTK4</text>
+  </g>
+</svg>

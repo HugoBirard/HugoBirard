@@ -1,0 +1,19 @@
+<svg width="860" height="68" viewBox="0 0 860 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wave-grad" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00FFCC" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00FFCC" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#A371F7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#A371F7" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace; }
+      .wave-line { stroke-dasharray: 18 10; animation: flow 8s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -140; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="858" height="66" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <path d="M24 22 Q 120 6, 215 22 T 405 22 T 595 22 T 836 22" stroke="url(#wave-grad)" stroke-width="1.6" fill="none" class="wave-line"/>
+  <text x="430" y="48" text-anchor="middle" class="mono" font-size="11.5" fill="#8B949E" letter-spacing="1.4">HUGO BIRARD  <tspan fill="#00FFCC">·</tspan>  EPITA SPE  <tspan fill="#00FFCC">·</tspan>  CRAFTING SYSTEMS &amp; DESKTOP TOOLS</text>
+</svg>
